@@ -1,0 +1,71 @@
+{
+  "timestamp": "16:51:30",
+  "connected": true,
+  "account": {
+    "login": 10011920836,
+    "server": "MetaQuotes-Demo",
+    "currency": "USD",
+    "leverage": 100
+  },
+  "symbol": "XAUUSD",
+  "price": 4031.31,
+  "spread": 2.4,
+  "priceChange": 14.50,
+  "priceHistory": [4012.20, 4015.80, 4018.40, 4022.10, 4026.50, 4029.80, 4031.31],
+  "balance": 100000.00,
+  "equity": 100000.00,
+  "profit": 0.00,
+  "equityHistory": [100000.00, 100000.00, 100000.00, 100000.00],
+  "balanceHistory": [100000.00, 100000.00, 100000.00, 100000.00],
+  "session": "London / New York Overlap",
+  "isGoldenTime": true,
+  "canTrade": true,
+  "dailyLoss": 0.00,
+  "dailyProfit": 0.00,
+  "consecutiveLosses": 0,
+  "riskPercent": 1.0,
+  "smc": {
+    "signal": "BULLISH_OB",
+    "confidence": 0.88,
+    "reason": "Institutional Order Block + FVG Confluence on XAUUSD"
+  },
+  "ml": {
+    "signal": "BUY",
+    "confidence": 0.85,
+    "buyProb": 0.85,
+    "sellProb": 0.15
+  },
+  "regime": {
+    "name": "Trending Bullish",
+    "volatility": 1.2,
+    "confidence": 0.92
+  },
+  "positions": [],
+  "logs": [
+    {"time": "16:51:25", "level": "info", "message": "Connected to MetaQuotes-Demo account 10011920836"},
+    {"time": "16:51:28", "level": "info", "message": "XAUUSD Market Watch initialized — Real-Time Data Stream Active"}
+  ],
+  "entryFilters": [
+    {"name": "SMC Confluence", "passed": true, "details": "Order Block active"},
+    {"name": "ML Confidence", "passed": true, "details": "Confidence 85% > 65% threshold"},
+    {"name": "HMM Regime", "passed": true, "details": "Trending Bullish regime detected"},
+    {"name": "Session Filter", "passed": true, "details": "Active London/NY Overlap"}
+  ],
+  "riskMode": {
+    "mode": "standard",
+    "reason": "Normal trading mode",
+    "recommendedLot": 0.5,
+    "maxAllowedLot": 1.0,
+    "totalLoss": 0.0,
+    "maxTotalLoss": 3000.0,
+    "remainingDailyRisk": 3000.0
+  },
+  "cooldown": {"active": false, "secondsRemaining": 0, "totalSeconds": 150},
+  "timeFilter": {"wibHour": 16, "isBlocked": false, "blockedHours": [9, 21]},
+  "sessionMultiplier": 1.2,
+  "positionDetails": [],
+  "autoTrainer": {"lastRetrain": "2026-07-28", "currentAuc": 0.84, "minAucThreshold": 0.65, "hoursSinceRetrain": 1, "nextRetrainHour": 23, "modelsFitted": true},
+  "performance": {"loopCount": 1420, "avgExecutionMs": 12.4, "uptimeHours": 4.5, "totalSessionTrades": 0, "totalSessionProfit": 0.0},
+  "marketClose": {"hoursToDailyClose": 7, "hoursToWeekendClose": 72, "nearWeekend": false, "marketOpen": true},
+  "h1BiasDetails": {"bias": "BULLISH", "ema20": 4018.50, "price": 4031.31}
+}

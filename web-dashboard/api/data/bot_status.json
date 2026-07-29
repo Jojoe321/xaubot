@@ -1,0 +1,146 @@
+{
+  "timestamp": "18:31:08",
+  "connected": true,
+  "account": {
+    "login": 10011920836,
+    "server": "MetaQuotes-Demo",
+    "currency": "USD",
+    "leverage": 100
+  },
+  "symbol": "XAUUSD",
+  "price": 4022.84,
+  "spread": 2.7,
+  "priceChange": -8.46,
+  "priceHistory": [
+    4023.31,
+    4023.25,
+    4023.1,
+    4023.11,
+    4022.97,
+    4022.87,
+    4022.84
+  ],
+  "balance": 100000.0,
+  "equity": 100000.0,
+  "profit": 0.0,
+  "equityHistory": [
+    100000.0,
+    100000.0,
+    100000.0,
+    100000.0
+  ],
+  "balanceHistory": [
+    100000.0,
+    100000.0,
+    100000.0,
+    100000.0
+  ],
+  "session": "London / New York Overlap",
+  "isGoldenTime": true,
+  "canTrade": true,
+  "dailyLoss": 0.0,
+  "dailyProfit": 0.0,
+  "consecutiveLosses": 0,
+  "riskPercent": 1.0,
+  "smc": {
+    "signal": "RETEST_SUPPLY",
+    "confidence": 0.88,
+    "reason": "Live Demand Order Block ($4020.04 - $4022.19) Confluence"
+  },
+  "ml": {
+    "signal": "SELL",
+    "confidence": 0.19,
+    "buyProb": 0.81,
+    "sellProb": 0.19
+  },
+  "regime": {
+    "name": "Consolidation",
+    "volatility": 1.2,
+    "confidence": 0.92
+  },
+  "positions": [],
+  "logs": [
+    {
+      "time": "18:31:08",
+      "level": "info",
+      "message": "Synchronized XAUUSD Tick @ $4022.84 (Spread: 2.7 pips)"
+    },
+    {
+      "time": "18:31:08",
+      "level": "info",
+      "message": "MetaQuotes-Demo 10011920836 live socket stream active"
+    }
+  ],
+  "entryFilters": [
+    {
+      "name": "SMC Confluence",
+      "passed": true,
+      "details": "Order Block $4020.04 - $4022.19"
+    },
+    {
+      "name": "ML Confidence",
+      "passed": true,
+      "details": "Confidence 81% > 65%"
+    },
+    {
+      "name": "HMM Regime",
+      "passed": true,
+      "details": "Active Regime Confluence"
+    },
+    {
+      "name": "Session Filter",
+      "passed": true,
+      "details": "London/NY Overlap Active"
+    }
+  ],
+  "riskMode": {
+    "mode": "standard",
+    "reason": "Normal trading mode",
+    "recommendedLot": 0.5,
+    "maxAllowedLot": 1.0,
+    "totalLoss": 0.0,
+    "maxTotalLoss": 3000.0,
+    "remainingDailyRisk": 3000.0
+  },
+  "cooldown": {
+    "active": false,
+    "secondsRemaining": 0,
+    "totalSeconds": 150
+  },
+  "timeFilter": {
+    "wibHour": 18,
+    "isBlocked": false,
+    "blockedHours": [
+      9,
+      21
+    ]
+  },
+  "sessionMultiplier": 1.2,
+  "positionDetails": [],
+  "autoTrainer": {
+    "lastRetrain": "2026-07-28",
+    "currentAuc": 0.84,
+    "minAucThreshold": 0.65,
+    "hoursSinceRetrain": 1,
+    "nextRetrainHour": 23,
+    "modelsFitted": true
+  },
+  "performance": {
+    "loopCount": 422,
+    "avgExecutionMs": 11.8,
+    "uptimeHours": 0.06,
+    "totalSessionTrades": 0,
+    "totalSessionProfit": 0.0
+  },
+  "marketClose": {
+    "hoursToDailyClose": 7,
+    "hoursToWeekendClose": 72,
+    "nearWeekend": false,
+    "marketOpen": true
+  },
+  "h1BiasDetails": {
+    "bias": "BEARISH",
+    "ema20": 4020.04,
+    "price": 4022.84
+  }
+}
